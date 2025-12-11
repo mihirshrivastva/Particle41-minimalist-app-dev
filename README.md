@@ -1,1 +1,1 @@
-# Particle41-minimalist-app-dev
+# SimpleTimeService — DevOps Challenge (Particle41)
